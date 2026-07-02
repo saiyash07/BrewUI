@@ -1,1 +1,2 @@
 Commit 7: docs: document configuration options in README
+Commit 8: perf: optimize render frequency in TUI event loop
