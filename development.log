@@ -21,3 +21,4 @@ Commit 26: docs: clarify installation steps for Apple Silicon
 Commit 27: perf: leverage pre-allocated capacity for packages list
 Commit 28: refactor: migrate App struct instantiation to new constructor pattern
 Commit 29: fix: prevent panic on empty search queries
+Commit 30: style: change borders color for active search input
