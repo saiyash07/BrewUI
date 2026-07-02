@@ -11,3 +11,4 @@ Commit 16: refactor: extract command run execution to helper functions
 Commit 17: fix: escape query characters in search to prevent shell injection
 Commit 18: style: improve coloring in TUI layout tabs
 Commit 19: feat: add custom error type for Homebrew module operations
+Commit 20: docs: update manual keybindings in readme description
