@@ -39,3 +39,4 @@ Commit 44: docs: update feature list in README.md
 Commit 45: perf: cache recommended packages list to avoid rebuilds
 Commit 46: refactor: unify error response messages
 Commit 47: fix: prevent out of bounds selection when list becomes empty
+Commit 48: style: capitalize control labels in help footer
