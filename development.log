@@ -43,3 +43,4 @@ Commit 48: style: capitalize control labels in help footer
 Commit 49: feat: read version info directly from Cargo.toml
 Commit 50: docs: clarify MIT license in LICENSE file
 Commit 51: perf: reuse JSON parser buffers across search operations
+Commit 52: refactor: simplify list item mapping closures
