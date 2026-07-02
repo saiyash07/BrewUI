@@ -50,3 +50,4 @@ Commit 55: feat: add local package version upgrade indicator placeholder
 Commit 56: docs: describe clipboard backend requirements in documentation
 Commit 57: perf: speed up installed packages detection algorithm
 Commit 58: refactor: clean up unused imports in main.rs
+Commit 59: fix: handle package description overflow with line wrap
