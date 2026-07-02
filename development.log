@@ -16,3 +16,4 @@ Commit 21: perf: reduce sleep duration in event polling loop
 Commit 22: refactor: use enum for application tab selection state
 Commit 23: fix: handle clipboard errors gracefully on systems without clipboard
 Commit 24: style: add spaces and clarify structure in UI rendering
+Commit 25: feat: handle stdout loss when piping commands
