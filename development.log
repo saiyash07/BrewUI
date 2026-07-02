@@ -61,3 +61,4 @@ Commit 66: style: make borders look more modern with rounded corners option supp
 Commit 67: feat: check homebrew health on startup
 Commit 68: docs: add badges to README.md
 Commit 69: perf: run cargo test in release configuration
+Commit 70: refactor: simplify conditional rendering blocks
