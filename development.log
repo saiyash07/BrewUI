@@ -31,3 +31,4 @@ Commit 36: style: adjust margins and padding of the main view
 Commit 37: feat: support Homebrew Cask installation status check
 Commit 38: docs: document troubleshooting steps for missing brew commands
 Commit 39: perf: optimize JSON deserialization memory allocations
+Commit 40: refactor: inline trivial helper structures
