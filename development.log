@@ -9,3 +9,4 @@ Commit 14: docs: add screenshots section to README.md
 Commit 15: perf: optimize package sorting performance
 Commit 16: refactor: extract command run execution to helper functions
 Commit 17: fix: escape query characters in search to prevent shell injection
+Commit 18: style: improve coloring in TUI layout tabs
