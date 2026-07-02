@@ -18,3 +18,4 @@ Commit 23: fix: handle clipboard errors gracefully on systems without clipboard
 Commit 24: style: add spaces and clarify structure in UI rendering
 Commit 25: feat: handle stdout loss when piping commands
 Commit 26: docs: clarify installation steps for Apple Silicon
+Commit 27: perf: leverage pre-allocated capacity for packages list
