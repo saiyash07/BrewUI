@@ -55,3 +55,4 @@ Commit 60: style: change selected list item background highlights
 Commit 61: feat: implement command output preview before copy
 Commit 62: docs: link to upstream project pages in package details
 Commit 63: perf: optimize static list allocations
+Commit 64: refactor: reduce clone operations in main loop state transitions
