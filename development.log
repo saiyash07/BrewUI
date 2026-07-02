@@ -3,3 +3,4 @@ Commit 8: perf: optimize render frequency in TUI event loop
 Commit 9: refactor: decouple terminal setup from main app logic
 Commit 10: style: run cargo fmt on all source files
 Commit 11: fix: handle missing cask/formula descriptions gracefully
+Commit 12: feat: add cargo check to CI workflow
