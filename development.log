@@ -7,3 +7,4 @@ Commit 12: feat: add cargo check to CI workflow
 Commit 13: chore: update dependencies in Cargo.toml
 Commit 14: docs: add screenshots section to README.md
 Commit 15: perf: optimize package sorting performance
+Commit 16: refactor: extract command run execution to helper functions
