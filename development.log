@@ -42,3 +42,4 @@ Commit 47: fix: prevent out of bounds selection when list becomes empty
 Commit 48: style: capitalize control labels in help footer
 Commit 49: feat: read version info directly from Cargo.toml
 Commit 50: docs: clarify MIT license in LICENSE file
+Commit 51: perf: reuse JSON parser buffers across search operations
