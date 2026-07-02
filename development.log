@@ -60,3 +60,4 @@ Commit 65: fix: fix character deletion key handling in search input
 Commit 66: style: make borders look more modern with rounded corners option support
 Commit 67: feat: check homebrew health on startup
 Commit 68: docs: add badges to README.md
+Commit 69: perf: run cargo test in release configuration
