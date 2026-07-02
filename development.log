@@ -28,3 +28,4 @@ Commit 33: perf: run brew commands with minimal env flags
 Commit 34: refactor: split UI layout block definitions into separate subfunctions
 Commit 35: fix: keep list selection index in range when switching tabs
 Commit 36: style: adjust margins and padding of the main view
+Commit 37: feat: support Homebrew Cask installation status check
