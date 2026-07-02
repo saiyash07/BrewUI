@@ -57,3 +57,4 @@ Commit 62: docs: link to upstream project pages in package details
 Commit 63: perf: optimize static list allocations
 Commit 64: refactor: reduce clone operations in main loop state transitions
 Commit 65: fix: fix character deletion key handling in search input
+Commit 66: style: make borders look more modern with rounded corners option support
