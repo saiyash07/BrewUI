@@ -48,3 +48,4 @@ Commit 53: fix: handle SIGINT signals cleanly in raw terminal mode
 Commit 54: style: align text in the detail panel center layout
 Commit 55: feat: add local package version upgrade indicator placeholder
 Commit 56: docs: describe clipboard backend requirements in documentation
+Commit 57: perf: speed up installed packages detection algorithm
