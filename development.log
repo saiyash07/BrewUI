@@ -46,3 +46,4 @@ Commit 51: perf: reuse JSON parser buffers across search operations
 Commit 52: refactor: simplify list item mapping closures
 Commit 53: fix: handle SIGINT signals cleanly in raw terminal mode
 Commit 54: style: align text in the detail panel center layout
+Commit 55: feat: add local package version upgrade indicator placeholder
