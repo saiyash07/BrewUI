@@ -25,3 +25,4 @@ Commit 30: style: change borders color for active search input
 Commit 31: feat: support custom Homebrew prefixes in path lookup
 Commit 32: docs: add contributing guidelines in CONTRIBUTING.md
 Commit 33: perf: run brew commands with minimal env flags
+Commit 34: refactor: split UI layout block definitions into separate subfunctions
