@@ -14,3 +14,4 @@ Commit 19: feat: add custom error type for Homebrew module operations
 Commit 20: docs: update manual keybindings in readme description
 Commit 21: perf: reduce sleep duration in event polling loop
 Commit 22: refactor: use enum for application tab selection state
+Commit 23: fix: handle clipboard errors gracefully on systems without clipboard
