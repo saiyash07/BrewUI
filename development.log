@@ -33,3 +33,4 @@ Commit 38: docs: document troubleshooting steps for missing brew commands
 Commit 39: perf: optimize JSON deserialization memory allocations
 Commit 40: refactor: inline trivial helper structures
 Commit 41: fix: handle brew command not found error cleanly with instructions
+Commit 42: style: format comments in brew.rs
