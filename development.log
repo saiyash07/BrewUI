@@ -35,3 +35,4 @@ Commit 40: refactor: inline trivial helper structures
 Commit 41: fix: handle brew command not found error cleanly with instructions
 Commit 42: style: format comments in brew.rs
 Commit 43: feat: add verbose logging flag to debug mode
+Commit 44: docs: update feature list in README.md
