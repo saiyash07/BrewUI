@@ -53,3 +53,4 @@ Commit 58: refactor: clean up unused imports in main.rs
 Commit 59: fix: handle package description overflow with line wrap
 Commit 60: style: change selected list item background highlights
 Commit 61: feat: implement command output preview before copy
+Commit 62: docs: link to upstream project pages in package details
