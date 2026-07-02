@@ -1,2 +1,3 @@
 Commit 7: docs: document configuration options in README
 Commit 8: perf: optimize render frequency in TUI event loop
+Commit 9: refactor: decouple terminal setup from main app logic
