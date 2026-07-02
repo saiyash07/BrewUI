@@ -65,3 +65,4 @@ Commit 70: refactor: simplify conditional rendering blocks
 Commit 71: fix: restore terminal state correctly even on panic scenarios
 Completed development cycle. 74 commits target reached.
 Commit 73: docs: add instructions for tab navigation to README.md
+Commit 74: refactor: clean up repository files
