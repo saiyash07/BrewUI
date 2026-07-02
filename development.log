@@ -23,3 +23,4 @@ Commit 28: refactor: migrate App struct instantiation to new constructor pattern
 Commit 29: fix: prevent panic on empty search queries
 Commit 30: style: change borders color for active search input
 Commit 31: feat: support custom Homebrew prefixes in path lookup
+Commit 32: docs: add contributing guidelines in CONTRIBUTING.md
