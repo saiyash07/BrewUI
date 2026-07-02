@@ -6,3 +6,4 @@ Commit 11: fix: handle missing cask/formula descriptions gracefully
 Commit 12: feat: add cargo check to CI workflow
 Commit 13: chore: update dependencies in Cargo.toml
 Commit 14: docs: add screenshots section to README.md
+Commit 15: perf: optimize package sorting performance
