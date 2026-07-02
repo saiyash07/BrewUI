@@ -36,3 +36,4 @@ Commit 41: fix: handle brew command not found error cleanly with instructions
 Commit 42: style: format comments in brew.rs
 Commit 43: feat: add verbose logging flag to debug mode
 Commit 44: docs: update feature list in README.md
+Commit 45: perf: cache recommended packages list to avoid rebuilds
